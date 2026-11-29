@@ -18,9 +18,9 @@ I am a second-year Computer Science (AI & ML) undergraduate focused on building 
 | Project | Architecture & Stack | Outcome / Highlight |
 | :--- | :--- | :--- |
 | **[where to PARTH](https://github.com/rudraworkswcode/wheretoPARTH)** | Self-hosted OSRM (Multi-Level Dijkstra) in Docker, FastAPI middleware, React UI | **1st / 75 teams** — Lakshya 2026 National Hackathon; lane-level urban routing across South India |
-| **[PIAMS](#https://github.com/bb-raghav/PIAMS)** | Django REST Framework backend with a custom Retrieval-Augmented Generation (RAG) pipeline | Structured query answering over local civic documentation |
+| **[PIAMS](https://github.com/bb-raghav/PIAMS)** | Django REST Framework backend with a custom Retrieval-Augmented Generation (RAG) pipeline | Structured query answering over local civic documentation |
 | **[OHMies](https://github.com/rudraworkswcode/OHMIES)** | Concurrent FastAPI ingestion pipeline, Supabase PostgreSQL, ML classification, React + Tailwind CSS | **1st / 50 teams** — 24-hour Department Hackathon; real-time energy analytics |
-| **[Hybrid QSVM Research](#https://github.com/rudraworkswcode/QMAMA)** | IBM Qiskit, PCA, ZZFeatureMap (16-dim Hilbert space), Scikit-learn | **3rd Place** — National Quantum Students' Summit 2026 (VTU); benchmarked on 150-sample sparse clinical data |
+| **[Hybrid QSVM Research](https://github.com/rudraworkswcode/QMAMA)** | IBM Qiskit, PCA, ZZFeatureMap (16-dim Hilbert space), Scikit-learn | **3rd Place** — National Quantum Students' Summit 2026 (VTU); benchmarked on 150-sample sparse clinical data |
 
 ---
 
